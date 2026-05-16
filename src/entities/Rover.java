@@ -1,5 +1,7 @@
 package entities;
 
+import entities.enums.SoilType;
+
 public class Rover {
     private int roverY;
     private int roverX;
@@ -45,9 +47,10 @@ public class Rover {
         
     }
 
-    public void consumeEnergy(){
+    public void consumeEnergy(SoilType soil){
 
-        
+        this.energy -= soil.getEnergyExpenditure() + BASE_MOVEMENT_COST;
+
     }
 
 
