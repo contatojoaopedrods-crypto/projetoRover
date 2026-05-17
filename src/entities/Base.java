@@ -5,7 +5,12 @@ public class Base {
     private int baseY;
     private int baseX;
 
+
     
+    public Base(int baseY, int baseX) {
+        this.baseY = baseY;
+        this.baseX = baseX;
+    }
 
     public int getBaseY() {
         return baseY;

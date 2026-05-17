@@ -54,6 +54,13 @@ public class Rover {
     }
 
 
+    public void takeDemage(SoilType soil){
+
+        this.life -= soil.getDamage();
+
+    }
+
+
     public double calculateDistance(Base base){
 
         double distance = Math.sqrt(Math.pow(this.roverX - base.getBaseX(), 2) + Math.pow(this.roverY - base.getBaseY(), 2));
@@ -68,6 +75,17 @@ public class Rover {
         
     }
 
+
+    public Rover(int roverY, int roverX, int life, int energy) {
+        this.roverY = roverY;
+        this.roverX = roverX;
+        this.life = life;
+        this.energy = energy;
+    }
+
+    public boolean isDead() {
+        return   life <= 0 || energy <= 0;
+    }
 
     public int getLife() {
         return life;
